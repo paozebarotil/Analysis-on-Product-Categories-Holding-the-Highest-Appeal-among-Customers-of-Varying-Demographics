@@ -36,7 +36,7 @@ Male customers lead in Electronics (_$80,170 vs. $76,735_).
 
 <img width="760" height="351" alt="image" src="https://github.com/user-attachments/assets/f5cff4bd-817f-49c5-9578-f7bb6a39ad6e" />
 
-Over 2023, total revenue peaked in May ($53,150), October ($46,580), and December ($44,690)—largely propelled by Electronics spikes (May: $23,245; December: $20,220)—while Beauty peaked in July ($16,090) and Clothing peaked in May ($17,455).
+Over 2023, total revenue peaked in May ($53,150), October ($46,580), and December ($44,690)—largely propelled by Electronics spikes (May: $23,245; December: $20,220)—while Beauty peaked in July ($16,090) and Clothing sales similarly peaking in May ($17,455).
 ## Recommendation
 1. Boost Beauty Purchase Frequency while Maintaining AOV
 2. Run Age-Targeted Merchandising & Paid Media Splits
