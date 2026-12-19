@@ -19,16 +19,16 @@ Overall performance is remarkably balanced across all three categories.
 ### Age: Older Shoppers (50–64) Drive Electronics, While Younger Shoppers (18–29) Favor Clothing & Beauty
 <img width="570" height="629" alt="image" src="https://github.com/user-attachments/assets/77d35197-f21a-4dc1-99e4-5b63fd0020cf" />
 
-Customers aged 50–64 represent the largest revenue-generating segment (_$143,155 total sales & 336 transactions_) and spend heavily on Electronics (_$62,000_) and Clothing (_$47,070_).
+**Customers aged 50–64** represent the largest revenue-generating segment (_$143,155 total sales & 336 transactions_) and spend heavily on **Electronics** (_$62,000_) and **Clothing** (_$47,070_).
 
 <img width="569" height="629" alt="image" src="https://github.com/user-attachments/assets/28e8519d-8297-4097-bbc8-79f49fd48099" />
 
-Conversely, customers aged 18–29 generate $123,155 (_251 transactions_), with Clothing (_$46,150_) and Beauty (_$41,400_) clearly outperforming Electronics (_$35,605_).
+Conversely, **customers aged 18–29** generate $123,155 (_251 transactions_), with **Clothing** (_$46,150_) and **Beauty** (_$41,400_) clearly outperforming **Electronics** (_$35,605_) among this demographic.
 
 ### Sex: Gender Preferences Diverge Across Categories & Peaks Vary by Month
 <img width="571" height="631" alt="image" src="https://github.com/user-attachments/assets/0342554b-5cce-4d12-94f7-1c3f75203edb" />
 
-Female customers generate higher total revenue overall (_$232,840 vs. $223,160 for males_) and lead in Clothing (_$81,275_) and Beauty (_$74,830_). 
+Female customers generate higher total revenue overall (_$232,840 vs. $223,160 for males_) and lead in **Clothing** (_$81,275_) and **Beauty** (_$74,830_) products. 
 
 <img width="568" height="628" alt="image" src="https://github.com/user-attachments/assets/306a2c27-1c13-4da2-a4fc-6a967a2198a2" />
 
@@ -36,9 +36,9 @@ Male customers lead in Electronics (_$80,170 vs. $76,735_).
 
 <img width="760" height="351" alt="image" src="https://github.com/user-attachments/assets/f5cff4bd-817f-49c5-9578-f7bb6a39ad6e" />
 
-Over 2023, total revenue peaked in May ($53,150), October ($46,580), and December ($44,690)—largely propelled by Electronics spikes (May: $23,245; December: $20,220)—while Beauty peaked in July ($16,090) and Clothing sales similarly peaking in May ($17,455).
+Over 2023, total revenue peaked in May (_$53,150_), October (_$46,580_), and December (_$44,690_)—largely propelled by Electronics spikes (May: _$23,245_; December: _$20,220_)—while Beauty peaked in July (_$16,090_) and Clothing sales similarly peaking in May (_$17,455_).
 ## Recommendation
-1. Boost Beauty Purchase Frequency while Maintaining AOV
-2. Run Age-Targeted Merchandising & Paid Media Splits
-3. Execute Gender-Aware Cross-Sell Bundles
-4. Stage Inventory & Promotions Around Category Peaks (and Fix the September Dip)
+1. Boost Beauty; Stay Stable.
+2. Start 'em Young, Keep 'em Wise.
+3. What's His is Hers, what's Hers can be His.
+4. Be the Special in the Season
