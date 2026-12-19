@@ -1,4 +1,7 @@
 # Analysis on Product Categories Holding the Highest Appeal among Customers of Varying Demographics (Sex and Age)
+
+<img width="1053" height="547" alt="image" src="https://github.com/user-attachments/assets/d07acb8f-4a47-4f46-8ce3-ec0b519ced06" />
+
 ## Project Overview
 The Grocer's Hypermarket has completed its first year of operations in 2023 and is looking to establish which product categories hold the highest "appeal" among customers to help the company maximize revenues for the coming year 2024. "Appeal" will be measured in the following parameters: (1) purchase frequency (_transaction count and units sold_), (2) revenue generation (_Total Sales_). and (3) willingness to spend per order (_Average Order Value or AOV_).
 ## Problem Statement
